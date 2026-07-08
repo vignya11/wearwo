@@ -1,0 +1,450 @@
+/* ==========================================
+   WEARORA DELIVERY SECTION
+========================================== */
+
+.delivery-section{
+    position:relative;
+    padding:100px 8%;
+    background:linear-gradient(
+        135deg,
+        #faf7ff,
+        #f4ebff,
+        #ede9fe,
+        #ffffff
+    );
+    overflow:hidden;
+}
+
+/* ==========================================
+   SECTION HEADER
+========================================== */
+
+.delivery-header{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.delivery-header span{
+    display:inline-block;
+    padding:10px 22px;
+    border-radius:30px;
+    background:#ede9fe;
+    color:#7c3aed;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+.delivery-header h2{
+    font-size:46px;
+    color:#4c1d95;
+    margin-bottom:16px;
+}
+
+.delivery-header p{
+    max-width:700px;
+    margin:auto;
+    color:#666;
+    line-height:1.8;
+    font-size:17px;
+}
+
+/* ==========================================
+   DELIVERY GRID
+========================================== */
+
+.delivery-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:28px;
+
+margin-bottom:70px;
+
+}
+
+/* ==========================================
+   SERVICE CARD
+========================================== */
+
+.delivery-card{
+
+background:rgba(255,255,255,.78);
+
+backdrop-filter:blur(18px);
+
+padding:30px;
+
+border-radius:26px;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,.45);
+
+box-shadow:
+0 18px 40px rgba(139,92,246,.12);
+
+transition:.35s;
+
+}
+
+.delivery-card:hover{
+
+box-shadow:
+0 28px 55px rgba(139,92,246,.22);
+
+}
+
+.delivery-icon{
+
+width:82px;
+
+height:82px;
+
+margin:auto;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:34px;
+
+color:white;
+
+margin-bottom:22px;
+
+box-shadow:
+0 12px 30px rgba(0,0,0,.15);
+
+}
+
+.delivery-card h3{
+
+font-size:22px;
+
+color:#312e81;
+
+margin-bottom:14px;
+
+}
+
+.delivery-card p{
+
+color:#666;
+
+line-height:1.8;
+
+}
+
+/* ==========================================
+   WORLD BANNER
+========================================== */
+
+.world-banner{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:40px;
+
+padding:35px 40px;
+
+border-radius:30px;
+
+background:linear-gradient(
+135deg,
+#8b5cf6,
+#a855f7,
+#c084fc
+);
+
+color:white;
+
+box-shadow:
+0 25px 50px rgba(139,92,246,.22);
+
+}
+
+.world-left{
+
+display:flex;
+
+align-items:center;
+
+gap:22px;
+
+}
+
+.world-icon{
+
+width:75px;
+
+height:75px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.18);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:32px;
+
+backdrop-filter:blur(12px);
+
+}
+/* ==========================================
+   WORLD BANNER CONTENT
+========================================== */
+
+.world-left h3{
+
+font-size:30px;
+
+margin-bottom:8px;
+
+font-weight:700;
+
+}
+
+.world-left p{
+
+line-height:1.8;
+
+opacity:.95;
+
+max-width:520px;
+
+}
+
+.world-right{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.world-right div{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:12px 18px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(12px);
+
+border-radius:18px;
+
+transition:.35s;
+
+}
+
+.world-right div:hover{
+
+transform:translateX(8px);
+
+background:rgba(255,255,255,.22);
+
+}
+
+.world-right svg{
+
+font-size:20px;
+
+color:#ffffff;
+
+flex-shrink:0;
+
+}
+
+.world-right span{
+
+font-size:16px;
+
+font-weight:500;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:1100px){
+
+.delivery-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.world-banner{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.world-right{
+
+width:100%;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.delivery-section{
+
+padding:70px 20px;
+
+}
+
+.delivery-header h2{
+
+font-size:34px;
+
+}
+
+.delivery-header p{
+
+font-size:15px;
+
+}
+
+.delivery-grid{
+
+grid-template-columns:1fr;
+
+gap:22px;
+
+}
+
+.delivery-card{
+
+padding:26px;
+
+}
+
+.world-banner{
+
+padding:28px;
+
+}
+
+.world-left{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:16px;
+
+}
+
+.world-left h3{
+
+font-size:24px;
+
+}
+
+.world-left p{
+
+font-size:15px;
+
+}
+
+}
+
+@media (max-width:480px){
+
+.delivery-header h2{
+
+font-size:28px;
+
+}
+
+.delivery-icon{
+
+width:70px;
+
+height:70px;
+
+font-size:28px;
+
+}
+
+.world-icon{
+
+width:60px;
+
+height:60px;
+
+font-size:26px;
+
+}
+
+.world-right div{
+
+padding:10px 14px;
+
+}
+
+.world-right span{
+
+font-size:14px;
+
+}
+
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.delivery-card:focus-within,
+.world-right div:focus-within{
+
+outline:3px solid #ddd6fe;
+
+outline-offset:4px;
+
+}
+
+@media (prefers-reduced-motion: reduce){
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+scroll-behavior:auto;
+
+}
+
+}
+
+/* ==========================================
+   END DELIVERY.CSS
+========================================== */

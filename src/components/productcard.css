@@ -1,0 +1,274 @@
+        <div className="product-actions">
+
+          <motion.button
+            className="cart-btn"
+            whileTap={{ scale: 0.95 }}
+            whileHover={{ scale: 1.05 }}
+            onClick={handleAddToCart}
+          >
+            <FaShoppingCart />
+            Add to Cart
+          </motion.button>
+
+          <motion.button
+            className="buy-btn"
+            whileTap={{ scale: 0.95 }}
+            whileHover={{ scale: 1.05 }}
+          >
+            <FaBolt />
+            Buy Now
+          </motion.button>
+
+        </div>
+
+      </div>
+    </motion.div>
+  );
+}
+
+export default ProductCard;
+/* ==========================================
+   PRODUCT ACTION BUTTONS
+========================================== */
+
+.product-actions{
+
+display:flex;
+
+gap:12px;
+
+}
+
+.cart-btn,
+.buy-btn{
+
+flex:1;
+
+padding:14px 16px;
+
+border:none;
+
+border-radius:14px;
+
+cursor:pointer;
+
+font-size:15px;
+
+font-weight:600;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:10px;
+
+transition:.35s ease;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+/* ========================= */
+
+.cart-btn{
+
+background:linear-gradient(
+90deg,
+#8b5cf6,
+#a855f7
+);
+
+color:white;
+
+}
+
+.buy-btn{
+
+background:#ffffff;
+
+color:#7c3aed;
+
+border:2px solid #d8b4fe;
+
+}
+
+/* ========================= */
+
+.cart-btn::before,
+.buy-btn::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:-120%;
+
+width:120%;
+height:100%;
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.45),
+transparent
+);
+
+transition:.8s;
+
+}
+
+.cart-btn:hover::before,
+.buy-btn:hover::before{
+
+left:130%;
+
+}
+
+.cart-btn:hover{
+
+transform:translateY(-4px);
+
+box-shadow:
+0 15px 35px rgba(139,92,246,.30);
+
+}
+
+.buy-btn:hover{
+
+background:#f7f2ff;
+
+transform:translateY(-4px);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.product-image{
+
+height:260px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.product-info{
+
+padding:20px;
+
+}
+
+.product-info h3{
+
+font-size:20px;
+
+}
+
+.price-row h2{
+
+font-size:24px;
+
+}
+
+.product-actions{
+
+flex-direction:column;
+
+}
+
+.cart-btn,
+.buy-btn{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.product-image{
+
+height:220px;
+
+}
+
+.discount-badge{
+
+font-size:11px;
+
+padding:6px 10px;
+
+}
+
+.wishlist-btn{
+
+width:40px;
+
+height:40px;
+
+font-size:16px;
+
+}
+
+.product-info{
+
+padding:18px;
+
+}
+
+.product-info h3{
+
+font-size:18px;
+
+}
+
+.category{
+
+font-size:12px;
+
+}
+
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.cart-btn:focus-visible,
+.buy-btn:focus-visible,
+.wishlist-btn:focus-visible{
+
+outline:3px solid #b388ff;
+
+outline-offset:3px;
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+scroll-behavior:auto;
+
+}
+
+}
+
+/* ==========================================
+   END PRODUCTCARD.CSS
+========================================== */

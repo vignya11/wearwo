@@ -1,0 +1,752 @@
+/* ==========================================
+   WEARORA NAVBAR
+========================================== */
+
+.navbar{
+
+position:sticky;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:80px;
+
+padding:0 6%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.65);
+
+backdrop-filter:blur(18px);
+
+border-bottom:1px solid rgba(255,255,255,.4);
+
+z-index:999;
+
+box-shadow:0 10px 25px rgba(123,58,237,.08);
+
+}
+
+/* ========================= */
+
+.logo-section{
+
+display:flex;
+
+align-items:center;
+
+}
+
+.logo-link{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+text-decoration:none;
+
+}
+
+.logo{
+
+width:55px;
+
+}
+
+.logo-link h2{
+
+font-size:28px;
+
+font-weight:700;
+
+background:linear-gradient(90deg,#8b5cf6,#c084fc);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+/* ========================= */
+
+.nav-links{
+
+display:flex;
+
+align-items:center;
+
+gap:35px;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+
+color:#555;
+
+font-weight:500;
+
+position:relative;
+
+transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+color:#7c3aed;
+
+}
+
+.nav-links a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:-8px;
+
+width:0;
+
+height:3px;
+
+background:#8b5cf6;
+
+border-radius:20px;
+
+transition:.35s;
+
+}
+
+.nav-links a:hover::after,
+
+.nav-links .active::after{
+
+width:100%;
+
+}
+
+.nav-links .active{
+
+color:#7c3aed;
+
+}
+
+/* ========================= */
+
+.search-box{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+background:white;
+
+padding:12px 18px;
+
+border-radius:40px;
+
+box-shadow:0 5px 20px rgba(123,58,237,.12);
+
+width:320px;
+
+transition:.3s;
+
+}
+
+.search-box:hover{
+
+transform:translateY(-2px);
+
+}
+
+.search-box input{
+
+border:none;
+
+outline:none;
+
+width:100%;
+
+font-size:15px;
+
+background:none;
+
+}
+
+.search-box svg{
+
+color:#8b5cf6;
+
+}
+/* ========================= */
+/* NAVIGATION ICONS */
+/* ========================= */
+
+.nav-icons{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+}
+
+.icon-box{
+
+position:relative;
+
+width:48px;
+
+height:48px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:white;
+
+border-radius:50%;
+
+text-decoration:none;
+
+color:#7c3aed;
+
+font-size:18px;
+
+box-shadow:0 8px 20px rgba(123,58,237,.12);
+
+transition:.35s;
+
+}
+
+.icon-box:hover{
+
+transform:translateY(-5px) scale(1.08);
+
+background:#f5eeff;
+
+}
+
+.icon-box span{
+
+position:absolute;
+
+top:-5px;
+
+right:-5px;
+
+width:20px;
+
+height:20px;
+
+border-radius:50%;
+
+background:#ff4d6d;
+
+color:white;
+
+font-size:11px;
+
+font-weight:600;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+/* ========================= */
+/* PROFILE */
+/* ========================= */
+
+.profile-menu{
+
+position:relative;
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+cursor:pointer;
+
+padding:10px 15px;
+
+border-radius:30px;
+
+background:white;
+
+box-shadow:0 8px 20px rgba(123,58,237,.12);
+
+transition:.3s;
+
+}
+
+.profile-menu:hover{
+
+background:#f4edff;
+
+}
+
+.profile-icon{
+
+font-size:26px;
+
+color:#7c3aed;
+
+}
+
+.down-icon{
+
+font-size:13px;
+
+color:#666;
+
+}
+
+.profile-dropdown{
+
+position:absolute;
+
+top:65px;
+
+right:0;
+
+width:220px;
+
+background:white;
+
+border-radius:18px;
+
+padding:12px 0;
+
+box-shadow:0 20px 40px rgba(123,58,237,.18);
+
+overflow:hidden;
+
+}
+
+.profile-dropdown a{
+
+display:block;
+
+padding:14px 22px;
+
+text-decoration:none;
+
+color:#555;
+
+font-size:15px;
+
+transition:.3s;
+
+}
+
+.profile-dropdown a:hover{
+
+background:#f4edff;
+
+color:#7c3aed;
+
+padding-left:30px;
+
+}
+
+/* ========================= */
+/* MOBILE BUTTON */
+/* ========================= */
+
+.menu-btn{
+
+display:none;
+
+width:46px;
+
+height:46px;
+
+border:none;
+
+border-radius:50%;
+
+background:#8b5cf6;
+
+color:white;
+
+font-size:20px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.menu-btn:hover{
+
+transform:rotate(90deg);
+
+}
+
+/* ========================= */
+/* MOBILE MENU */
+/* ========================= */
+
+.mobile-menu{
+
+position:fixed;
+
+top:80px;
+
+right:0;
+
+width:280px;
+
+height:calc(100vh - 80px);
+
+background:rgba(255,255,255,.95);
+
+backdrop-filter:blur(18px);
+
+display:flex;
+
+flex-direction:column;
+
+padding:30px;
+
+gap:18px;
+
+box-shadow:-10px 0 30px rgba(123,58,237,.15);
+
+z-index:998;
+
+}
+
+.mobile-menu a{
+
+text-decoration:none;
+
+font-size:17px;
+
+font-weight:500;
+
+color:#555;
+
+padding:12px 15px;
+
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+.mobile-menu a:hover,
+
+.mobile-menu .active{
+
+background:#ede2ff;
+
+color:#7c3aed;
+
+}
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width:1200px){
+
+.search-box{
+
+width:240px;
+
+}
+
+.nav-links{
+
+gap:22px;
+
+}
+
+}
+
+@media (max-width:992px){
+
+.nav-links{
+
+display:none;
+
+}
+
+.search-box{
+
+display:none;
+
+}
+
+.menu-btn{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.profile-menu{
+
+display:none;
+
+}
+
+.navbar{
+
+padding:0 5%;
+
+}
+
+.logo{
+
+width:48px;
+
+}
+
+.logo-link h2{
+
+font-size:24px;
+
+}
+
+}
+
+/* ========================= */
+
+@media (max-width:768px){
+
+.navbar{
+
+height:72px;
+
+padding:0 20px;
+
+}
+
+.mobile-menu{
+
+top:72px;
+
+height:calc(100vh - 72px);
+
+width:100%;
+
+padding:30px 25px;
+
+}
+
+.icon-box{
+
+width:42px;
+
+height:42px;
+
+font-size:16px;
+
+}
+
+.icon-box span{
+
+width:18px;
+
+height:18px;
+
+font-size:10px;
+
+}
+
+}
+
+/* ========================= */
+
+@media (max-width:480px){
+
+.logo{
+
+width:42px;
+
+}
+
+.logo-link h2{
+
+font-size:20px;
+
+}
+
+.nav-icons{
+
+gap:10px;
+
+}
+
+.icon-box{
+
+width:38px;
+
+height:38px;
+
+}
+
+.mobile-menu a{
+
+font-size:16px;
+
+padding:14px;
+
+}
+
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+.navbar{
+
+animation:navbarDrop .7s ease;
+
+}
+
+@keyframes navbarDrop{
+
+from{
+
+opacity:0;
+
+transform:translateY(-35px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.icon-box,
+.profile-menu,
+.search-box{
+
+transition:
+transform .3s ease,
+box-shadow .3s ease,
+background .3s ease;
+
+}
+
+.search-box:focus-within{
+
+box-shadow:
+0 0 0 4px rgba(179,136,255,.18),
+0 10px 25px rgba(123,58,237,.16);
+
+}
+
+.mobile-menu{
+
+animation:slideMenu .35s ease;
+
+}
+
+@keyframes slideMenu{
+
+from{
+
+transform:translateX(100%);
+
+}
+
+to{
+
+transform:translateX(0);
+
+}
+
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.nav-links a:focus-visible,
+.mobile-menu a:focus-visible,
+.icon-box:focus-visible,
+.menu-btn:focus-visible,
+.profile-menu:focus-visible{
+
+outline:3px solid #b388ff;
+
+outline-offset:4px;
+
+border-radius:10px;
+
+}
+
+button{
+
+font-family:inherit;
+
+}
+
+a{
+
+-webkit-tap-highlight-color:transparent;
+
+}
+
+*{
+
+scroll-behavior:smooth;
+
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce){
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+scroll-behavior:auto;
+
+}
+
+}
+
+/* ==========================================
+   END OF NAVBAR.CSS
+========================================== */

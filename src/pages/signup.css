@@ -1,0 +1,1098 @@
+/* ==========================================
+   WEARORA - Signup Page
+   Premium Lavender Startup UI
+========================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#faf7ff;
+    overflow-x:hidden;
+}
+
+/* ============================= */
+/* PAGE */
+/* ============================= */
+
+.signup-page{
+
+    min-height:100vh;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    background:linear-gradient(
+        135deg,
+        #faf7ff,
+        #f4ecff,
+        #eadcff,
+        #d9c3ff
+    );
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* ============================= */
+/* FLOATING BLOBS */
+/* ============================= */
+
+.signup-blobs span{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(12px);
+
+    opacity:.45;
+
+    animation:blobFloat 15s infinite ease-in-out;
+
+}
+
+.signup-blobs span:nth-child(1){
+
+    width:260px;
+    height:260px;
+
+    background:#d5b8ff;
+
+    top:-80px;
+    left:-80px;
+
+}
+
+.signup-blobs span:nth-child(2){
+
+    width:320px;
+    height:320px;
+
+    background:#b388ff;
+
+    bottom:-120px;
+    right:-100px;
+
+    animation-duration:18s;
+
+}
+
+.signup-blobs span:nth-child(3){
+
+    width:180px;
+    height:180px;
+
+    background:#f3ddff;
+
+    top:40%;
+    left:48%;
+
+}
+
+@keyframes blobFloat{
+
+    0%{
+
+        transform:translateY(0px) rotate(0deg);
+
+    }
+
+    50%{
+
+        transform:translateY(-35px) rotate(15deg);
+
+    }
+
+    100%{
+
+        transform:translateY(0px) rotate(0deg);
+
+    }
+
+}
+
+/* ============================= */
+/* CARD */
+/* ============================= */
+
+.signup-card{
+
+    width:470px;
+
+    margin:auto;
+
+    padding:45px;
+
+    background:rgba(255,255,255,.55);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:30px;
+
+    border:1px solid rgba(255,255,255,.4);
+
+    box-shadow:
+
+    0 18px 45px rgba(90,50,180,.18);
+
+    z-index:10;
+
+}
+
+.signup-logo{
+
+    width:90px;
+
+    display:block;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+}
+
+.signup-card h1{
+
+    text-align:center;
+
+    color:#7b2cff;
+
+    font-size:34px;
+
+    margin-bottom:10px;
+
+}
+
+.signup-card p{
+
+    text-align:center;
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* ============================= */
+/* INPUTS */
+/* ============================= */
+
+.input-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:white;
+
+    padding:15px 18px;
+
+    border-radius:15px;
+
+    margin-bottom:18px;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 8px 20px rgba(180,160,255,.16);
+
+}
+
+.input-box:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.input-box:focus-within{
+
+    border:2px solid #b388ff;
+
+}
+
+.input-box .icon{
+
+    margin-right:15px;
+
+    color:#8c52ff;
+
+    font-size:18px;
+
+}
+
+.input-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    font-size:15px;
+
+    color:#444;
+
+}
+
+.eye-btn{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    color:#7c3aed;
+
+    font-size:18px;
+
+}
+
+/* ============================= */
+/* PASSWORD STRENGTH */
+/* ============================= */
+
+.strength{
+
+    margin-top:-8px;
+
+    margin-bottom:20px;
+
+    font-size:14px;
+
+    color:#666;
+
+}
+
+.strength span{
+
+    margin-left:8px;
+
+    font-weight:600;
+
+}
+
+.weak{
+
+    color:#ff4d4f;
+
+}
+
+.medium{
+
+    color:#ff9800;
+
+}
+
+.strong{
+
+    color:#28c76f;
+
+}
+
+/* ============================= */
+/* SIGNUP BUTTON */
+/* ============================= */
+
+.signup-btn{
+
+    width:100%;
+
+    margin-top:10px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    background:linear-gradient(
+        90deg,
+        #b388ff,
+        #7c3aed
+    );
+
+    transition:.35s;
+
+}
+
+.signup-btn:hover{
+
+    box-shadow:
+
+    0 15px 30px rgba(123,58,237,.35);
+
+}
+/* ============================= */
+/* DIVIDER */
+/* ============================= */
+
+.divider{
+
+    position:relative;
+
+    text-align:center;
+
+    margin:30px 0;
+
+}
+
+.divider::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    top:50%;
+
+    width:100%;
+    height:1px;
+
+    background:#ddd;
+
+}
+
+.divider span{
+
+    position:relative;
+
+    padding:0 18px;
+
+    background:rgba(255,255,255,.9);
+
+    color:#888;
+
+    font-size:14px;
+
+    z-index:2;
+
+}
+
+/* ============================= */
+/* SOCIAL LOGIN */
+/* ============================= */
+
+.social-login{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+    margin-top:15px;
+
+}
+
+.social-login button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    transition:.35s ease;
+
+}
+
+.google-btn{
+
+    background:#fff;
+
+    color:#444;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.google-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+
+}
+
+.facebook-btn{
+
+    background:linear-gradient(
+        90deg,
+        #8b5cf6,
+        #6d28d9
+    );
+
+    color:white;
+
+}
+
+.facebook-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 30px rgba(109,40,217,.35);
+
+}
+
+/* ============================= */
+/* LOGIN LINK */
+/* ============================= */
+
+.login-link{
+
+    text-align:center;
+
+    margin-top:28px;
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+.login-link a{
+
+    color:#7c3aed;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.login-link a:hover{
+
+    color:#5b21b6;
+
+}
+
+/* ============================= */
+/* RIGHT IMAGE */
+/* ============================= */
+
+.signup-image{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.signup-image img{
+
+    width:82%;
+
+    border-radius:35px;
+
+    object-fit:cover;
+
+    box-shadow:0 25px 60px rgba(123,58,237,.25);
+
+    animation:imageZoom 7s infinite alternate ease-in-out;
+
+}
+
+@keyframes imageZoom{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.05);
+
+    }
+
+}
+
+/* ============================= */
+/* IMAGE OVERLAY */
+/* ============================= */
+
+.overlay{
+
+    position:absolute;
+
+    width:82%;
+
+    height:100%;
+
+    border-radius:35px;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    flex-direction:column;
+
+    padding:60px;
+
+    background:linear-gradient(
+
+        to top,
+
+        rgba(76,29,149,.75),
+
+        rgba(76,29,149,.10)
+
+    );
+
+    color:white;
+
+}
+
+.overlay h2{
+
+    font-size:48px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.overlay p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    max-width:420px;
+
+}
+/* ============================= */
+/* EXTRA ANIMATIONS */
+/* ============================= */
+
+.signup-card{
+    animation:cardFade .9s ease;
+}
+
+@keyframes cardFade{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.signup-logo{
+
+    animation:logoFloat 4s ease-in-out infinite;
+
+}
+
+@keyframes logoFloat{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* ============================= */
+/* INPUT PLACEHOLDER */
+/* ============================= */
+
+.input-box input::placeholder{
+
+    color:#999;
+
+    transition:.3s;
+
+}
+
+.input-box input:focus::placeholder{
+
+    opacity:.4;
+
+}
+
+/* ============================= */
+/* CUSTOM SCROLLBAR */
+/* ============================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f6efff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#b388ff;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#8b5cf6;
+
+}
+
+/* ============================= */
+/* TABLET */
+/* ============================= */
+
+@media (max-width:1100px){
+
+.signup-page{
+
+grid-template-columns:1fr;
+
+padding:40px;
+
+}
+
+.signup-image{
+
+display:none;
+
+}
+
+.signup-card{
+
+width:100%;
+max-width:520px;
+
+}
+
+}
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+
+@media (max-width:768px){
+
+.signup-page{
+
+padding:25px;
+
+}
+
+.signup-card{
+
+padding:35px 25px;
+
+border-radius:24px;
+
+}
+
+.signup-card h1{
+
+font-size:30px;
+
+}
+
+.signup-card p{
+
+font-size:14px;
+
+}
+
+.input-box{
+
+padding:14px;
+
+}
+
+.signup-btn{
+
+padding:15px;
+
+font-size:16px;
+
+}
+
+.social-login button{
+
+font-size:14px;
+
+padding:14px;
+
+}
+
+.login-link{
+
+font-size:14px;
+
+}
+
+}
+
+/* ============================= */
+/* SMALL MOBILE */
+/* ============================= */
+
+@media (max-width:480px){
+
+.signup-page{
+
+padding:15px;
+
+}
+
+.signup-card{
+
+padding:22px 18px;
+
+}
+
+.signup-logo{
+
+width:70px;
+
+}
+
+.signup-card h1{
+
+font-size:26px;
+
+}
+
+.signup-card p{
+
+font-size:13px;
+
+margin-bottom:25px;
+
+}
+
+.input-box{
+
+padding:12px;
+
+margin-bottom:15px;
+
+}
+
+.signup-btn{
+
+padding:14px;
+
+font-size:15px;
+
+}
+
+.divider{
+
+margin:22px 0;
+
+}
+
+.social-login{
+
+gap:12px;
+
+}
+
+.social-login button{
+
+padding:13px;
+
+}
+
+.login-link{
+
+margin-top:22px;
+
+}
+
+}
+/* ==========================================
+   FINAL POLISH
+========================================== */
+
+/* Smooth page transitions */
+.signup-page,
+.signup-card,
+.input-box,
+.signup-btn,
+.social-login button,
+.login-link a{
+    transition:all .35s ease;
+}
+
+/* Card glow */
+.signup-card:hover{
+    transform:translateY(-6px);
+    box-shadow:
+        0 30px 70px rgba(123,58,237,.22),
+        0 8px 25px rgba(179,136,255,.15);
+}
+
+/* Premium button animation */
+.signup-btn{
+    position:relative;
+    overflow:hidden;
+}
+
+.signup-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-120%;
+    top:0;
+
+    width:120%;
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.45),
+        transparent
+    );
+
+    transition:.8s;
+
+}
+
+.signup-btn:hover::before{
+
+    left:130%;
+
+}
+
+/* Input shadow */
+
+.input-box:focus-within{
+
+    box-shadow:
+        0 0 0 4px rgba(179,136,255,.18),
+        0 12px 30px rgba(179,136,255,.18);
+
+}
+
+/* Image hover */
+
+.signup-image img:hover{
+
+    transform:scale(1.06);
+
+}
+
+/* Overlay animation */
+
+.overlay{
+
+    animation:overlayFade 1.2s ease;
+
+}
+
+@keyframes overlayFade{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/* Floating overlay text */
+
+.overlay h2{
+
+    animation:titleUp 1s ease;
+
+}
+
+.overlay p{
+
+    animation:textUp 1.2s ease;
+
+}
+
+@keyframes titleUp{
+
+    from{
+
+        transform:translateY(30px);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes textUp{
+
+    from{
+
+        transform:translateY(40px);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+/* Social button icon animation */
+
+.social-login button svg{
+
+    transition:.35s;
+
+}
+
+.social-login button:hover svg{
+
+    transform:rotate(-8deg) scale(1.15);
+
+}
+
+/* Links */
+
+a{
+
+    transition:.3s;
+
+}
+
+/* Remove blue tap highlight */
+
+button,
+input,
+a{
+
+    -webkit-tap-highlight-color:transparent;
+
+}
+
+/* Accessibility */
+
+button:focus-visible,
+input:focus-visible{
+
+    outline:3px solid #b388ff;
+
+    outline-offset:3px;
+
+}
+
+/* Reduced motion support */
+
+@media (prefers-reduced-motion: reduce){
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+scroll-behavior:auto;
+
+}
+
+}
+
+/* ==========================================
+   END OF SIGNUP.CSS
+========================================== */

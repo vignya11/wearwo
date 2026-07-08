@@ -1,0 +1,474 @@
+/* ==========================================
+   WEARORA ADMIN DASHBOARD
+========================================== */
+
+
+.admin-page{
+
+    min-height:100vh;
+
+    background:#faf7ff;
+
+    overflow:hidden;
+
+}
+
+
+
+/* ==========================================
+   ADMIN HEADER
+========================================== */
+
+
+.admin-header{
+
+    height:400px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #4c1d95,
+        #a855f7
+    );
+
+}
+
+
+
+.admin-header span{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.2);
+
+    backdrop-filter:blur(12px);
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.admin-header h1{
+
+    font-size:55px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.admin-header p{
+
+    font-size:18px;
+
+}
+
+
+
+/* ==========================================
+   DASHBOARD
+========================================== */
+
+
+.admin-dashboard{
+
+    padding:80px 8%;
+
+}
+
+
+
+/* ==========================================
+   STATISTICS CARDS
+========================================== */
+
+
+.admin-stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-bottom:60px;
+
+}
+
+
+
+.admin-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:
+
+    0 15px 40px rgba(139,92,246,.15);
+
+    transition:.35s;
+
+}
+
+
+
+.admin-card svg{
+
+    font-size:35px;
+
+    color:#8b5cf6;
+
+}
+
+
+
+.admin-card h2{
+
+    color:#4c1d95;
+
+    margin-bottom:5px;
+
+}
+
+
+
+.admin-card p{
+
+    color:#666;
+
+}
+/* ==========================================
+   ADMIN SECTIONS
+========================================== */
+
+
+.admin-section{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    margin-bottom:40px;
+
+    box-shadow:
+
+    0 20px 45px rgba(139,92,246,.12);
+
+}
+
+
+
+.admin-section h2{
+
+    color:#4c1d95;
+
+    font-size:28px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+/* ==========================================
+   ADMIN TABLE
+========================================== */
+
+
+.admin-table{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+
+
+.admin-table-head,
+
+.admin-row{
+
+    display:grid;
+
+    grid-template-columns:2fr 2fr 1fr 1fr;
+
+    align-items:center;
+
+    padding:18px;
+
+}
+
+
+
+.admin-table-head{
+
+    background:#ede9fe;
+
+    color:#6d28d9;
+
+    font-weight:700;
+
+}
+
+
+
+.admin-row{
+
+    border-bottom:1px solid #eee;
+
+    color:#555;
+
+}
+
+
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+
+.actions{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+
+
+.actions button{
+
+    width:38px;
+
+    height:38px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:#ede9fe;
+
+    color:#7c3aed;
+
+    transition:.3s;
+
+}
+
+
+
+.actions button:hover{
+
+    background:#8b5cf6;
+
+    color:white;
+
+    transform:scale(1.1);
+
+}
+
+
+
+/* ==========================================
+   FLOATING EFFECT
+========================================== */
+
+
+.admin-dashboard::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:300px;
+
+    height:300px;
+
+    background:#ddd6fe;
+
+    border-radius:50%;
+
+    filter:blur(100px);
+
+    right:-120px;
+
+    top:500px;
+
+    opacity:.5;
+
+}
+
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+
+@media(max-width:1100px){
+
+
+.admin-stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+@media(max-width:768px){
+
+
+.admin-header h1{
+
+font-size:38px;
+
+}
+
+
+
+.admin-header p{
+
+font-size:15px;
+
+}
+
+
+
+.admin-dashboard{
+
+padding:60px 20px;
+
+}
+
+
+
+.admin-stats{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.admin-section{
+
+padding:25px;
+
+}
+
+
+
+.admin-table-head,
+
+.admin-row{
+
+grid-template-columns:1.5fr 1fr 1fr;
+
+font-size:14px;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:480px){
+
+
+.admin-header h1{
+
+font-size:30px;
+
+}
+
+
+
+.admin-section h2{
+
+font-size:22px;
+
+}
+
+
+
+}
+
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+
+button:focus-visible{
+
+outline:3px solid #c4b5fd;
+
+outline-offset:4px;
+
+}
+
+
+
+@media(prefers-reduced-motion:reduce){
+
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+}
+
+
+}
+
+
+/* ==========================================
+   END ADMIN.CSS
+========================================== */

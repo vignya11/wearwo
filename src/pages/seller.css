@@ -1,0 +1,528 @@
+/* ==========================================
+   WEARORA SELLER DASHBOARD
+========================================== */
+
+
+.seller-page{
+
+    min-height:100vh;
+
+    background:#faf7ff;
+
+    overflow:hidden;
+
+}
+
+
+
+/* ==========================================
+   SELLER HEADER
+========================================== */
+
+
+.seller-header{
+
+    height:400px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #7c3aed,
+        #c084fc
+    );
+
+}
+
+
+
+.seller-header span{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.2);
+
+    backdrop-filter:blur(10px);
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.seller-header h1{
+
+    font-size:55px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.seller-header p{
+
+    font-size:18px;
+
+    max-width:600px;
+
+}
+
+
+
+/* ==========================================
+   DASHBOARD SECTION
+========================================== */
+
+
+.seller-dashboard{
+
+    padding:80px 8%;
+
+}
+
+
+
+/* ==========================================
+   STAT CARDS
+========================================== */
+
+
+.seller-stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-bottom:60px;
+
+}
+
+
+
+.stat-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:
+
+    0 15px 40px rgba(139,92,246,.12);
+
+    transition:.35s;
+
+}
+
+
+
+.stat-card svg{
+
+    font-size:35px;
+
+    color:#8b5cf6;
+
+}
+
+
+
+.stat-card h2{
+
+    color:#4c1d95;
+
+    margin-bottom:5px;
+
+}
+
+
+
+.stat-card p{
+
+    color:#666;
+
+}
+/* ==========================================
+   PRODUCT MANAGEMENT
+========================================== */
+
+
+.seller-products{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    box-shadow:
+
+    0 20px 45px rgba(139,92,246,.12);
+
+    margin-bottom:50px;
+
+}
+
+
+
+.seller-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.seller-title h2{
+
+    color:#4c1d95;
+
+    font-size:28px;
+
+}
+
+
+
+.seller-title button{
+
+    border:none;
+
+    padding:13px 25px;
+
+    border-radius:30px;
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #8b5cf6,
+        #a855f7
+    );
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+
+
+/* ==========================================
+   TABLE
+========================================== */
+
+
+.product-table{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+
+
+.table-head,
+
+.table-row{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    padding:18px;
+
+    align-items:center;
+
+}
+
+
+
+.table-head{
+
+    background:#ede9fe;
+
+    color:#6d28d9;
+
+    font-weight:700;
+
+}
+
+
+
+.table-row{
+
+    border-bottom:1px solid #eee;
+
+    color:#555;
+
+}
+
+
+
+/* ==========================================
+   ANALYTICS
+========================================== */
+
+
+.analytics-box{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    box-shadow:
+
+    0 20px 45px rgba(139,92,246,.12);
+
+}
+
+
+
+.analytics-box h2{
+
+    color:#4c1d95;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.chart-placeholder{
+
+    height:220px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:center;
+
+    gap:25px;
+
+}
+
+
+
+.chart-placeholder div{
+
+    width:45px;
+
+    background:
+
+    linear-gradient(
+        180deg,
+        #c084fc,
+        #8b5cf6
+    );
+
+    border-radius:20px 20px 0 0;
+
+    animation:chartGrow 1s ease;
+
+}
+
+
+
+.chart-placeholder div:nth-child(1){
+
+    height:80px;
+
+}
+
+
+
+.chart-placeholder div:nth-child(2){
+
+    height:140px;
+
+}
+
+
+
+.chart-placeholder div:nth-child(3){
+
+    height:110px;
+
+}
+
+
+
+.chart-placeholder div:nth-child(4){
+
+    height:180px;
+
+}
+
+
+
+@keyframes chartGrow{
+
+from{
+
+height:0;
+
+}
+
+
+}
+
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+
+@media(max-width:1100px){
+
+
+.seller-stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+@media(max-width:768px){
+
+
+.seller-header h1{
+
+font-size:38px;
+
+}
+
+
+
+.seller-header p{
+
+font-size:15px;
+
+}
+
+
+
+.seller-dashboard{
+
+padding:60px 20px;
+
+}
+
+
+
+.seller-stats{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.seller-title{
+
+flex-direction:column;
+
+gap:20px;
+
+align-items:flex-start;
+
+}
+
+
+
+.table-head,
+
+.table-row{
+
+grid-template-columns:1.5fr 1fr 1fr;
+
+font-size:14px;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:480px){
+
+
+.seller-header h1{
+
+font-size:30px;
+
+}
+
+
+
+.seller-products,
+
+.analytics-box{
+
+padding:25px;
+
+}
+
+
+
+}
+
+
+
+/* ==========================================
+   END SELLER.CSS
+========================================== */

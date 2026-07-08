@@ -1,0 +1,443 @@
+/* ==========================================
+   WEARORA MEN PAGE
+========================================== */
+
+.men-page{
+
+background:#faf7ff;
+
+min-height:100vh;
+
+overflow:hidden;
+
+}
+
+
+/* ==========================================
+   MEN HERO BANNER
+========================================== */
+
+
+.men-banner{
+
+height:520px;
+
+display:flex;
+
+align-items:center;
+
+padding:0 8%;
+
+position:relative;
+
+background:
+
+linear-gradient(
+135deg,
+rgba(76,29,149,.88),
+rgba(139,92,246,.75)
+),
+
+url("/banner.jpg");
+
+
+background-size:cover;
+
+background-position:center;
+
+color:white;
+
+}
+
+
+
+.men-banner::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:
+
+linear-gradient(
+90deg,
+rgba(0,0,0,.35),
+transparent
+);
+
+}
+
+
+
+.men-banner div{
+
+position:relative;
+
+z-index:2;
+
+max-width:650px;
+
+}
+
+
+
+.men-banner span{
+
+display:inline-block;
+
+padding:10px 22px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(12px);
+
+border-radius:30px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+
+
+.men-banner h1{
+
+font-size:60px;
+
+line-height:1.2;
+
+margin-bottom:20px;
+
+}
+
+
+
+.men-banner p{
+
+font-size:18px;
+
+line-height:1.8;
+
+max-width:560px;
+
+}
+
+
+
+/* ==========================================
+   MEN PRODUCTS
+========================================== */
+
+
+.men-products{
+
+padding:90px 8%;
+
+position:relative;
+
+}
+
+
+/* ==========================================
+   FILTER BUTTONS
+========================================== */
+
+
+.men-filter{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+margin-bottom:50px;
+
+}
+
+
+
+.men-filter button{
+
+padding:12px 30px;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+background:#ede9fe;
+
+color:#6d28d9;
+
+font-weight:600;
+
+transition:.35s;
+
+}
+
+
+
+.men-filter button:hover{
+
+transform:translateY(-4px);
+
+}
+
+
+
+.men-filter .active{
+
+background:
+
+linear-gradient(
+90deg,
+#7c3aed,
+#a855f7
+);
+
+color:white;
+
+}
+/* ==========================================
+   MEN PRODUCT GRID
+========================================== */
+
+.men-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+}
+
+
+
+/* ==========================================
+   BACKGROUND EFFECT
+========================================== */
+
+
+.men-products::before{
+
+content:"";
+
+position:absolute;
+
+width:320px;
+
+height:320px;
+
+background:#ddd6fe;
+
+border-radius:50%;
+
+filter:blur(100px);
+
+right:-150px;
+
+top:150px;
+
+opacity:.45;
+
+}
+
+
+
+/* ==========================================
+   PRODUCT ENTRY ANIMATION
+========================================== */
+
+
+.men-grid>*{
+
+animation:menProduct .6s ease;
+
+}
+
+
+
+@keyframes menProduct{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+
+@media(max-width:1100px){
+
+
+.men-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+.men-banner h1{
+
+font-size:48px;
+
+}
+
+
+}
+
+
+
+
+
+@media(max-width:768px){
+
+
+.men-banner{
+
+height:430px;
+
+padding:0 25px;
+
+}
+
+
+
+.men-banner h1{
+
+font-size:36px;
+
+}
+
+
+
+.men-banner p{
+
+font-size:15px;
+
+}
+
+
+
+.men-products{
+
+padding:70px 20px;
+
+}
+
+
+
+.men-grid{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.men-filter{
+
+flex-wrap:wrap;
+
+}
+
+
+
+}
+
+
+
+
+@media(max-width:480px){
+
+
+.men-banner span{
+
+font-size:13px;
+
+}
+
+
+
+.men-banner h1{
+
+font-size:30px;
+
+}
+
+
+
+.men-filter button{
+
+padding:10px 22px;
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+
+.men-filter button:focus-visible{
+
+outline:3px solid #c4b5fd;
+
+outline-offset:4px;
+
+}
+
+
+
+@media(prefers-reduced-motion:reduce){
+
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+}
+
+
+}
+
+
+
+/* ==========================================
+   END MEN.CSS
+========================================== */

@@ -1,0 +1,293 @@
+/* ==========================================
+   WEARORA GLOBAL CSS
+========================================== */
+
+
+@import url(
+'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap'
+);
+
+
+
+/* ==========================================
+   ROOT VARIABLES
+========================================== */
+
+
+:root{
+
+
+--primary:#8b5cf6;
+
+--secondary:#c084fc;
+
+--light:#faf7ff;
+
+--soft:#ede9fe;
+
+--dark:#4c1d95;
+
+--white:#ffffff;
+
+--text:#444;
+
+
+}
+
+
+
+/* ==========================================
+   GLOBAL RESET
+========================================== */
+
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+}
+
+
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+
+
+body{
+
+background:var(--light);
+
+color:var(--text);
+
+overflow-x:hidden;
+
+}
+
+
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+
+
+button{
+
+font-family:inherit;
+
+}
+
+
+
+img{
+
+max-width:100%;
+
+display:block;
+
+}
+
+
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+
+
+::-webkit-scrollbar-track{
+
+background:#f3e8ff;
+
+}
+
+
+
+::-webkit-scrollbar-thumb{
+
+background:
+
+linear-gradient(
+180deg,
+#8b5cf6,
+#c084fc
+);
+
+border-radius:20px;
+
+}
+
+
+
+/* ==========================================
+   SELECTION
+========================================== */
+
+
+::selection{
+
+background:#c084fc;
+
+color:white;
+
+}
+
+
+
+/* ==========================================
+   COMMON ANIMATIONS
+========================================== */
+
+
+.fade-in{
+
+animation:fadeIn .8s ease;
+
+}
+
+
+
+@keyframes fadeIn{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+.float-animation{
+
+animation:floating 4s infinite ease-in-out;
+
+}
+
+
+
+@keyframes floating{
+
+
+0%{
+
+transform:translateY(0);
+
+}
+
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+
+100%{
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+/* ==========================================
+   GLOBAL BUTTON STYLE
+========================================== */
+
+
+.primary-btn{
+
+padding:14px 30px;
+
+border:none;
+
+border-radius:30px;
+
+background:
+
+linear-gradient(
+90deg,
+#8b5cf6,
+#a855f7
+);
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+
+
+.primary-btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+
+0 15px 30px rgba(139,92,246,.35);
+
+}
+
+
+
+/* ==========================================
+   RESPONSIVE DEFAULT
+========================================== */
+
+
+@media(max-width:768px){
+
+
+body{
+
+font-size:15px;
+
+}
+
+
+}
+

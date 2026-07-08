@@ -1,0 +1,308 @@
+/* ==========================================
+   WEARORA HOME PAGE
+========================================== */
+
+.home-page{
+
+    width:100%;
+    overflow:hidden;
+    background:#faf7ff;
+
+}
+
+
+/* ==========================================
+   PRODUCTS SECTION
+========================================== */
+
+.products-section{
+
+    padding:100px 8%;
+
+    background:linear-gradient(
+        135deg,
+        #ffffff,
+        #faf7ff,
+        #f3e8ff
+    );
+
+}
+
+
+/* ==========================================
+   PRODUCTS HEADER
+========================================== */
+
+.products-heading{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+
+.products-heading span{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    background:#ede9fe;
+
+    color:#7c3aed;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+}
+
+
+.products-heading h2{
+
+    font-size:48px;
+
+    color:#4c1d95;
+
+    margin-bottom:15px;
+
+}
+
+
+.products-heading p{
+
+    color:#666;
+
+    font-size:17px;
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+
+
+/* ==========================================
+   PRODUCT GRID
+========================================== */
+
+.products-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+
+
+/* ==========================================
+   SECTION ANIMATION
+========================================== */
+
+
+.products-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:300px;
+
+    height:300px;
+
+    background:#c4b5fd;
+
+    opacity:.15;
+
+    border-radius:50%;
+
+    filter:blur(80px);
+
+}
+
+
+
+/* ==========================================
+   SMOOTH SCROLL
+========================================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+
+@media(max-width:1200px){
+
+.products-grid{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+
+
+
+@media(max-width:992px){
+
+.products-section{
+
+    padding:80px 5%;
+
+}
+
+
+.products-heading h2{
+
+    font-size:40px;
+
+}
+
+
+.products-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+
+@media(max-width:768px){
+
+
+.products-section{
+
+    padding:70px 20px;
+
+}
+
+
+.products-heading h2{
+
+    font-size:34px;
+
+}
+
+
+.products-heading p{
+
+    font-size:15px;
+
+}
+
+
+.products-grid{
+
+    grid-template-columns:1fr;
+
+    gap:25px;
+
+}
+
+
+}
+
+
+
+@media(max-width:480px){
+
+
+.products-heading span{
+
+    font-size:13px;
+
+}
+
+
+.products-heading h2{
+
+    font-size:28px;
+
+}
+
+
+.products-heading p{
+
+    line-height:1.6;
+
+}
+
+
+}
+
+
+/* ==========================================
+   PAGE TRANSITION EFFECT
+========================================== */
+
+
+.home-page main{
+
+animation:pageFade .8s ease;
+
+}
+
+
+@keyframes pageFade{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+
+@media(prefers-reduced-motion:reduce){
+
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+scroll-behavior:auto;
+
+}
+
+
+}
+
+
+/* ==========================================
+   END HOME.CSS
+========================================== */

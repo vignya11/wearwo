@@ -1,0 +1,410 @@
+/* ==========================================
+   WEARORA SPLASH SCREEN
+========================================== */
+
+.splash-page{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+overflow:hidden;
+
+background:linear-gradient(
+135deg,
+#faf7ff,
+#e9d5ff,
+#c084fc,
+#8b5cf6
+);
+
+}
+
+
+/* ==========================================
+   ANIMATED PARTICLES
+========================================== */
+
+.splash-particles span{
+
+position:absolute;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.35);
+
+animation:particleFloat 10s infinite ease-in-out;
+
+}
+
+
+.splash-particles span:nth-child(1){
+
+width:120px;
+height:120px;
+
+top:10%;
+left:15%;
+
+}
+
+
+.splash-particles span:nth-child(2){
+
+width:80px;
+height:80px;
+
+top:65%;
+left:10%;
+
+animation-delay:2s;
+
+}
+
+
+.splash-particles span:nth-child(3){
+
+width:150px;
+height:150px;
+
+right:10%;
+top:20%;
+
+animation-delay:4s;
+
+}
+
+
+.splash-particles span:nth-child(4){
+
+width:90px;
+height:90px;
+
+right:20%;
+bottom:15%;
+
+animation-delay:1s;
+
+}
+
+
+.splash-particles span:nth-child(5){
+
+width:60px;
+height:60px;
+
+left:45%;
+bottom:10%;
+
+animation-delay:3s;
+
+}
+
+
+
+@keyframes particleFloat{
+
+
+0%{
+
+transform:translateY(0) scale(1);
+
+}
+
+
+50%{
+
+transform:translateY(-40px) scale(1.1);
+
+}
+
+
+100%{
+
+transform:translateY(0) scale(1);
+
+}
+
+
+}
+
+
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+
+.splash-content{
+
+text-align:center;
+
+position:relative;
+
+z-index:2;
+
+color:white;
+
+}
+
+
+/* ==========================================
+   LOGO
+========================================== */
+
+
+.splash-logo{
+
+width:180px;
+
+height:180px;
+
+object-fit:contain;
+
+filter:
+
+drop-shadow(
+0 20px 40px rgba(0,0,0,.25)
+);
+
+}
+
+
+
+/* ==========================================
+   TITLE
+========================================== */
+
+
+.splash-content h1{
+
+font-size:70px;
+
+letter-spacing:8px;
+
+margin:20px 0 10px;
+
+font-weight:800;
+
+text-shadow:
+
+0 10px 30px rgba(0,0,0,.2);
+
+}
+
+
+.splash-content p{
+
+font-size:22px;
+
+letter-spacing:2px;
+
+opacity:.95;
+
+}
+/* ==========================================
+   LOADING SECTION
+========================================== */
+
+.loading-box{
+
+width:320px;
+
+margin:40px auto 0;
+
+}
+
+
+.loading-bar{
+
+height:10px;
+
+width:100%;
+
+background:rgba(255,255,255,.3);
+
+border-radius:20px;
+
+overflow:hidden;
+
+backdrop-filter:blur(10px);
+
+}
+
+
+.loading-progress{
+
+height:100%;
+
+border-radius:20px;
+
+background:white;
+
+box-shadow:
+
+0 0 20px rgba(255,255,255,.8);
+
+}
+
+
+.loading-box span{
+
+display:block;
+
+margin-top:15px;
+
+font-size:14px;
+
+font-weight:600;
+
+letter-spacing:1px;
+
+}
+
+
+/* ==========================================
+   GLOW EFFECT
+========================================== */
+
+
+.splash-content::before{
+
+content:"";
+
+position:absolute;
+
+width:300px;
+
+height:300px;
+
+background:
+
+rgba(255,255,255,.2);
+
+border-radius:50%;
+
+filter:blur(80px);
+
+top:50%;
+
+left:50%;
+
+transform:
+
+translate(-50%,-50%);
+
+z-index:-1;
+
+}
+
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+
+@media(max-width:768px){
+
+
+.splash-logo{
+
+width:140px;
+
+height:140px;
+
+}
+
+
+.splash-content h1{
+
+font-size:45px;
+
+letter-spacing:5px;
+
+}
+
+
+.splash-content p{
+
+font-size:18px;
+
+}
+
+
+.loading-box{
+
+width:260px;
+
+}
+
+
+}
+
+
+
+@media(max-width:480px){
+
+
+.splash-logo{
+
+width:110px;
+
+height:110px;
+
+}
+
+
+.splash-content h1{
+
+font-size:34px;
+
+letter-spacing:3px;
+
+}
+
+
+.splash-content p{
+
+font-size:15px;
+
+}
+
+
+.loading-box{
+
+width:220px;
+
+}
+
+}
+
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+
+@media(prefers-reduced-motion:reduce){
+
+*{
+
+animation:none !important;
+
+transition:none !important;
+
+}
+
+}
+
+
+/* ==========================================
+   END SPLASH.CSS
+========================================== */

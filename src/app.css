@@ -1,0 +1,273 @@
+/* ==========================================
+   WEARORA APP GLOBAL STYLE
+========================================== */
+
+
+/* ==========================================
+   PAGE TRANSITION
+========================================== */
+
+
+.page-transition{
+
+    animation:pageLoad .6s ease;
+
+}
+
+
+
+@keyframes pageLoad{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+/* ==========================================
+   GLOBAL CONTAINER
+========================================== */
+
+
+.container{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+}
+
+
+
+/* ==========================================
+   GLASS EFFECT
+========================================== */
+
+
+.glass{
+
+    background:
+
+    rgba(255,255,255,.65);
+
+    backdrop-filter:
+
+    blur(15px);
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.4);
+
+}
+
+
+
+/* ==========================================
+   GRADIENT TEXT
+========================================== */
+
+
+.gradient-text{
+
+
+background:
+
+linear-gradient(
+90deg,
+#7c3aed,
+#a855f7
+);
+
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+
+}
+
+
+
+/* ==========================================
+   FLOATING BACKGROUND BLOBS
+========================================== */
+
+
+.app-blob-one{
+
+
+position:fixed;
+
+width:300px;
+
+height:300px;
+
+background:#ddd6fe;
+
+border-radius:50%;
+
+filter:blur(100px);
+
+top:100px;
+
+left:-150px;
+
+z-index:-1;
+
+}
+
+
+
+.app-blob-two{
+
+
+position:fixed;
+
+width:350px;
+
+height:350px;
+
+background:#fbcfe8;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+bottom:100px;
+
+right:-150px;
+
+z-index:-1;
+
+}
+
+
+
+/* ==========================================
+   LOADING SCREEN
+========================================== */
+
+
+.loader{
+
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+border:6px solid #ede9fe;
+
+border-top-color:#8b5cf6;
+
+animation:spin 1s linear infinite;
+
+
+}
+
+
+
+@keyframes spin{
+
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+
+}
+
+
+
+/* ==========================================
+   EMPTY STATE COMMON
+========================================== */
+
+
+.empty-state{
+
+
+padding:60px 30px;
+
+text-align:center;
+
+background:white;
+
+border-radius:30px;
+
+box-shadow:
+
+0 15px 40px rgba(139,92,246,.12);
+
+
+}
+
+
+
+.empty-state h2{
+
+
+color:#4c1d95;
+
+margin-bottom:15px;
+
+
+}
+
+
+
+.empty-state p{
+
+
+color:#666;
+
+
+}
+
+
+
+/* ==========================================
+   MOBILE HELPERS
+========================================== */
+
+
+@media(max-width:768px){
+
+
+.container{
+
+width:92%;
+
+}
+
+
+}
+
+
+
+/* ==========================================
+   END APPCSS
+========================================== */
